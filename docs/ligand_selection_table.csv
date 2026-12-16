@@ -1,0 +1,401 @@
+ligand_id,heavy_atoms,group,template_pdb,template_ligand,shared_core_atoms,selection_reason,gnina_cnn_score,gnina_vina_score,template_core_rmsd_A,posebusters_pass
+blind_challenge_001,21,Matched crystal template,9RM6,A1JHN,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.946,-7.792,0.381,True
+blind_challenge_002,21,Matched crystal template,7IA1,A1B8K,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9788,-7.973,1.161,True
+blind_challenge_003,22,Matched crystal template,7IA8,A1B8V,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.4873,-1.121,1.09,True
+blind_challenge_004,21,Matched crystal template,7IA6,A1B8L,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8967,-6.967,0.653,True
+blind_challenge_005,21,Matched crystal template,7I9S,A1B9C,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9397,-8.009,0.397,True
+blind_challenge_006,22,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9828,-8.269,0.36,True
+blind_challenge_007,22,Matched crystal template,7IA3,A1B8I,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9266,-8.391,0.345,True
+blind_challenge_008,21,Matched crystal template,7IA2,A1B8J,15,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9561,-8.199,0.514,True
+blind_challenge_009,21,Matched crystal template,7IAE,A1B9J,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9408,-8.199,0.254,True
+blind_challenge_010,21,Matched crystal template,7IA6,A1B8L,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9627,-7.524,0.216,True
+blind_challenge_011,21,Matched crystal template,7IA2,A1B8J,15,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.867,-7.626,0.536,True
+blind_challenge_012,22,Matched crystal template,7IA2,A1B8J,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9514,-7.822,0.501,True
+blind_challenge_013,21,Matched crystal template,7IAJ,A1B82,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9537,-7.594,0.232,True
+blind_challenge_014,11,Small fragment (no close template),7H1S,A1AJQ,7,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.8107,-3.726,,True
+blind_challenge_015,12,Small fragment (no close template),7H1S,A1AJQ,7,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.8924,-3.435,,True
+blind_challenge_016,23,Larger ligand (no close template),7I9K,A1B88,7,Top-scoring pose from AI-built docking (GNINA score),0.8576,-4.799,,True
+blind_challenge_017,14,Small fragment (no close template),7H1S,A1AJQ,9,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.8645,-5.011,,True
+blind_challenge_018,12,Matched crystal template,7H2N,A1AJ9,12,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8318,-3.184,0.497,True
+blind_challenge_019,25,Larger ligand (no close template),7I9K,A1B88,11,Top-scoring pose from AI-built docking (GNINA score),0.9038,-5.095,,True
+blind_challenge_020,10,Small fragment (no close template),7H1S,A1AJQ,6,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.9574,-3.363,,True
+blind_challenge_021,20,Matched crystal template,7IA7,A1B8W,13,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9518,-6.125,0.226,True
+blind_challenge_022,14,Small fragment (no close template),7H1S,A1AJQ,6,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.8839,-4.089,,True
+blind_challenge_023,25,Larger ligand (no close template),7I9K,A1B88,7,Top-scoring pose from AI-built docking (GNINA score),0.6778,-6.35,,True
+blind_challenge_024,26,Larger ligand (no close template),7I9K,A1B88,10,Top-scoring pose from AI-built docking (GNINA score),0.6973,-5.818,,True
+blind_challenge_025,15,Small fragment (no close template),7H1S,A1AJQ,7,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.8929,-4.599,,True
+blind_challenge_026,9,Small fragment (no close template),7H1S,A1AJQ,7,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.8968,-4.087,,True
+blind_challenge_027,12,Small fragment (no close template),7H1S,A1AJQ,10,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.7903,-4.132,,True
+blind_challenge_028,11,Small fragment (no close template),7H1S,A1AJQ,10,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.8591,-4.679,,True
+blind_challenge_029,10,Matched crystal template,7H1H,NZ1,10,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.7445,-3.719,0.116,True
+blind_challenge_030,11,Matched crystal template,7IAM,A1B8Z,11,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.7799,-4.129,0.364,True
+blind_challenge_031,14,Matched crystal template,7H1X,T6R,11,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9217,-3.678,0.164,True
+blind_challenge_032,13,Small fragment (no close template),7H1S,A1AJQ,9,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.9228,-4.862,,True
+blind_challenge_033,11,Small fragment (no close template),7H1S,A1AJQ,10,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.8126,-6.053,,True
+blind_challenge_034,11,Small fragment (no close template),7H1S,A1AJQ,9,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.7579,-3.405,,True
+blind_challenge_035,11,Small fragment (no close template),7H1S,A1AJQ,11,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.6982,-4.912,,True
+blind_challenge_036,10,Matched crystal template,7H1I,VWJ,10,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9373,-5.539,0.116,True
+blind_challenge_037,12,Small fragment (no close template),7H1S,A1AJQ,10,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.713,-4.506,,True
+blind_challenge_038,10,Matched crystal template,7H1J,JOV,10,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9607,-4.981,0.178,True
+blind_challenge_039,11,Matched crystal template,7IAM,A1B8Z,10,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9396,-5.201,0.18,True
+blind_challenge_040,12,Small fragment (no close template),7H1S,A1AJQ,11,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.7782,-4.095,,True
+blind_challenge_041,11,Small fragment (no close template),7H1S,A1AJQ,10,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.8844,-5.018,,True
+blind_challenge_042,11,Matched crystal template,7H1I,VWJ,11,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9686,-5.458,0.12,True
+blind_challenge_043,11,Small fragment (no close template),7H1S,A1AJQ,10,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.8748,-3.843,,True
+blind_challenge_044,11,Small fragment (no close template),7H1S,A1AJQ,7,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.9205,-4.442,,True
+blind_challenge_045,11,Small fragment (no close template),7H1S,A1AJQ,11,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.9165,-4.687,,True
+blind_challenge_046,10,Matched crystal template,7I9O,A1B9O,10,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9169,-4.757,0.12,True
+blind_challenge_047,11,Small fragment (no close template),7H1S,A1AJQ,10,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.8703,-3.691,,True
+blind_challenge_048,10,Small fragment (no close template),7H1S,A1AJQ,6,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.962,-4.038,,True
+blind_challenge_049,12,Small fragment (no close template),7H1S,A1AJQ,7,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.9049,-4.463,,True
+blind_challenge_050,17,Small fragment (no close template),7H1S,A1AJQ,9,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.9004,-4.289,,True
+blind_challenge_051,18,Matched crystal template,9RM7,A1JHL,17,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8711,-5.872,0.135,True
+blind_challenge_052,21,Matched crystal template,7IA9,A1B8U,17,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9728,-5.751,0.542,True
+blind_challenge_053,20,Matched crystal template,9RM6,A1JHN,17,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9114,-7.14,0.329,True
+blind_challenge_054,19,Matched crystal template,7I9V,A1B9G,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8022,-6.167,0.269,True
+blind_challenge_055,17,Matched crystal template,9RM6,A1JHN,17,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9515,-6.567,0.252,True
+blind_challenge_056,19,Matched crystal template,9RM6,A1JHN,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9278,-7.287,0.38,True
+blind_challenge_057,22,Matched crystal template,7I9S,A1B9C,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9447,-7.846,1.737,True
+blind_challenge_058,22,Matched crystal template,7IA2,A1B8J,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9064,-7.204,0.349,True
+blind_challenge_059,21,Matched crystal template,7IAJ,A1B82,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9451,-6.822,0.883,True
+blind_challenge_060,22,Matched crystal template,7IAJ,A1B82,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9236,-7.588,0.332,True
+blind_challenge_061,19,Matched crystal template,9RM6,A1JHN,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9285,-7.297,0.341,True
+blind_challenge_062,23,Matched crystal template,7IA8,A1B8V,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9693,-8.091,0.452,True
+blind_challenge_063,21,Matched crystal template,7IA4,A1B8H,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9385,-7.497,0.983,True
+blind_challenge_064,18,Matched crystal template,9RM6,A1JHN,17,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9444,-6.543,0.272,True
+blind_challenge_065,23,Matched crystal template,7IA8,A1B8V,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9105,-6.783,0.483,True
+blind_challenge_066,18,Matched crystal template,7IA8,A1B8V,17,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9192,-6.498,0.284,True
+blind_challenge_067,25,Matched crystal template,7IA2,A1B8J,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8415,-7.387,1.431,True
+blind_challenge_068,27,Matched crystal template,7I9S,A1B9C,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8568,-8.102,1.741,True
+blind_challenge_069,22,Matched crystal template,7IA4,A1B8H,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9641,-8.178,0.379,True
+blind_challenge_070,18,Matched crystal template,7IA3,A1B8I,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9335,-7.142,0.418,True
+blind_challenge_071,22,Matched crystal template,7IA2,A1B8J,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9556,-8.203,0.326,True
+blind_challenge_072,21,Matched crystal template,9RM6,A1JHN,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9798,-8.18,0.344,True
+blind_challenge_073,21,Matched crystal template,7IA6,A1B8L,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.971,-6.568,0.405,True
+blind_challenge_074,18,Matched crystal template,7I9S,A1B9C,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9761,-6.807,0.344,True
+blind_challenge_075,19,Matched crystal template,9RM6,A1JHN,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.6031,-6.389,2.25,True
+blind_challenge_076,19,Matched crystal template,9RM7,A1JHL,17,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8905,-5.673,0.535,True
+blind_challenge_077,20,Matched crystal template,9RM6,A1JHN,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.7863,-6.435,0.396,True
+blind_challenge_078,18,Matched crystal template,9RM6,A1JHN,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9843,-6.821,0.251,True
+blind_challenge_079,19,Matched crystal template,7IA8,A1B8V,17,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9485,-6.53,0.303,True
+blind_challenge_080,18,Matched crystal template,9RM7,A1JHL,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9411,-6.325,0.118,True
+blind_challenge_081,18,Matched crystal template,7I9S,A1B9C,17,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9272,-6.675,0.313,True
+blind_challenge_082,23,Matched crystal template,9RM6,A1JHN,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9171,-7.319,0.358,True
+blind_challenge_083,21,Matched crystal template,9RM6,A1JHN,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.731,-6.682,0.388,True
+blind_challenge_084,23,Larger ligand (no close template),7I9K,A1B88,11,Top-scoring pose from AI-built docking (GNINA score),0.6842,-4.731,,True
+blind_challenge_085,22,Larger ligand (no close template),7I9K,A1B88,11,Top-scoring pose from AI-built docking (GNINA score),0.7903,-4.529,,True
+blind_challenge_086,26,Matched crystal template,7HPH,A1BGS,15,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.3117,-4.789,0.581,True
+blind_challenge_087,22,Matched crystal template,7HP5,A1BHA,15,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.1658,-3.178,0.879,True
+blind_challenge_088,22,Larger ligand (no close template),7I9K,A1B88,11,Top-scoring pose from AI-built docking (GNINA score),0.7876,-5.03,,True
+blind_challenge_089,24,Matched crystal template,7HP5,A1BHA,17,AI-built docking pose with light local relaxation to clear tight contact,0.2117,-4.817,0.616,True
+blind_challenge_090,25,Matched crystal template,7HP5,A1BHA,17,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.2119,-0.015,0.767,True
+blind_challenge_091,23,Matched crystal template,7HP7,A1BGN,15,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.6039,-4.386,0.57,True
+blind_challenge_092,24,Larger ligand (no close template),7I9K,A1B88,9,Top-scoring pose from AI-built docking (GNINA score),0.5908,-4.974,,True
+blind_challenge_093,22,Larger ligand (no close template),7I9K,A1B88,7,Top-scoring pose from AI-built docking (GNINA score),0.5666,-5.212,,True
+blind_challenge_094,25,Larger ligand (no close template),7I9K,A1B88,8,Top-scoring pose from AI-built docking (GNINA score),0.3279,-5.381,,True
+blind_challenge_095,21,Matched crystal template,7IA2,A1B8J,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.88,-7.084,0.32,True
+blind_challenge_096,17,Matched crystal template,7IAI,A1B83,14,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.6314,-4.008,1.171,True
+blind_challenge_097,22,Larger ligand (no close template),7I9K,A1B88,11,Top-scoring pose from AI-built docking (GNINA score),0.2497,-4.99,,True
+blind_challenge_098,16,Matched crystal template,7H1N,U4C,15,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8519,-5.795,0.313,True
+blind_challenge_099,23,Matched crystal template,7H1J,JOV,15,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8171,-5.142,0.498,True
+blind_challenge_100,25,Matched crystal template,7HP5,A1BHA,17,AI-built docking pose with light local relaxation to clear tight contact,0.0912,-4.067,1.122,True
+blind_challenge_101,27,Larger ligand (no close template),7I9K,A1B88,8,Top-scoring pose from AI-built docking (GNINA score),0.4258,-5.731,,True
+blind_challenge_102,25,Larger ligand (no close template),7I9K,A1B88,10,Top-scoring pose from AI-built docking (GNINA score),0.6618,-5.303,,True
+blind_challenge_103,25,Larger ligand (no close template),7I9K,A1B88,6,Top-scoring pose from AI-built docking (GNINA score),0.5577,-6.312,,True
+blind_challenge_104,27,Larger ligand (no close template),7I9K,A1B88,9,Top-scoring pose from AI-built docking (GNINA score),0.2192,-6.931,,True
+blind_challenge_105,27,Matched crystal template,7H1N,U4C,15,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.6582,-6.307,0.354,True
+blind_challenge_106,27,Matched crystal template,7H1N,U4C,15,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.7331,-7.349,0.472,True
+blind_challenge_107,22,Larger ligand (no close template),7I9K,A1B88,9,Top-scoring pose from AI-built docking (GNINA score),0.7589,-4.249,,True
+blind_challenge_108,25,Matched crystal template,7H1N,U4C,15,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8829,-6.203,0.321,True
+blind_challenge_109,29,Matched crystal template,7I9J,A1B89,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8685,-5.953,0.453,True
+blind_challenge_110,28,Matched crystal template,7H1N,U4C,15,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.6295,-6.869,0.366,True
+blind_challenge_111,23,Larger ligand (no close template),7I9K,A1B88,9,Top-scoring pose from AI-built docking (GNINA score),0.6819,-4.696,,True
+blind_challenge_112,21,Matched crystal template,7I1Z,A1BXQ,13,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.6227,-2.362,0.821,True
+blind_challenge_113,22,Larger ligand (no close template),7I9K,A1B88,7,Top-scoring pose from AI-built docking (GNINA score),0.6546,-4.221,,True
+blind_challenge_114,28,Matched crystal template,7I9J,A1B89,12,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.6857,-4.005,0.795,True
+blind_challenge_115,30,Matched crystal template,7I9J,A1B89,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8377,-6.256,0.565,True
+blind_challenge_116,29,Matched crystal template,7I9J,A1B89,28,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9302,-5.855,0.393,True
+blind_challenge_117,28,Matched crystal template,7I9J,A1B89,20,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8939,-6.231,0.507,True
+blind_challenge_118,30,Matched crystal template,7I9J,A1B89,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9487,-6.619,0.216,True
+blind_challenge_119,29,Matched crystal template,7I9J,A1B89,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8071,-5.373,0.906,True
+blind_challenge_120,24,Matched crystal template,7I9J,A1B89,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9556,-6.243,0.47,True
+blind_challenge_121,21,Matched crystal template,7I9J,A1B89,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9619,-6.536,0.569,True
+blind_challenge_122,23,Matched crystal template,7I9J,A1B89,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9298,-5.319,0.499,True
+blind_challenge_123,22,Matched crystal template,7I9J,A1B89,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9413,-6.54,0.619,True
+blind_challenge_124,24,Matched crystal template,7I9J,A1B89,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9407,-6.014,0.375,True
+blind_challenge_125,23,Matched crystal template,7I9J,A1B89,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9216,-5.577,0.987,True
+blind_challenge_126,31,Matched crystal template,7I9K,A1B88,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.6375,-5.348,0.813,True
+blind_challenge_127,30,Matched crystal template,7I9L,A1B87,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9334,-6.162,0.326,True
+blind_challenge_128,21,Matched crystal template,7I9J,A1B89,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9702,-7.595,0.215,True
+blind_challenge_129,36,Larger ligand (no close template),7I9K,A1B88,11,Top-scoring pose from AI-built docking (GNINA score),0.2802,-4.68,,True
+blind_challenge_130,24,Matched crystal template,7I9J,A1B89,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9308,-6.399,0.951,True
+blind_challenge_131,30,Matched crystal template,7I9J,A1B89,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9124,-6.052,0.325,True
+blind_challenge_132,32,Matched crystal template,7I9J,A1B89,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8459,-6.265,0.648,True
+blind_challenge_133,31,Matched crystal template,7I9J,A1B89,28,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8681,-6.217,0.348,True
+blind_challenge_134,32,Matched crystal template,7I9J,A1B89,27,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9241,-6.248,0.913,True
+blind_challenge_135,29,Matched crystal template,7I9J,A1B89,12,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.7361,-6.365,0.514,True
+blind_challenge_136,31,Matched crystal template,7I9J,A1B89,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9364,-6.792,0.262,True
+blind_challenge_137,30,Matched crystal template,7I9J,A1B89,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9295,-5.489,0.208,True
+blind_challenge_138,29,Larger ligand (no close template),7I9K,A1B88,11,Top-scoring pose from AI-built docking (GNINA score),0.5561,-4.671,,True
+blind_challenge_139,31,Matched crystal template,7I9J,A1B89,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.914,-6.272,0.264,True
+blind_challenge_140,25,Larger ligand (no close template),7I9K,A1B88,10,Top-scoring pose from AI-built docking (GNINA score),0.2886,-4.4,,True
+blind_challenge_141,30,Matched crystal template,7I9J,A1B89,29,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.958,-6.552,0.578,True
+blind_challenge_142,21,Matched crystal template,7I9J,A1B89,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9634,-6.754,0.245,True
+blind_challenge_143,23,Matched crystal template,7I9J,A1B89,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9456,-6.391,0.439,True
+blind_challenge_144,21,Matched crystal template,7I9J,A1B89,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9519,-6.91,0.52,True
+blind_challenge_145,23,Matched crystal template,7IAB,A1B8S,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9152,-6.751,0.312,True
+blind_challenge_146,21,Matched crystal template,7HP2,A1BHC,20,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.739,-3.653,1.045,True
+blind_challenge_147,30,Matched crystal template,7I9J,A1B89,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.789,-6.215,0.163,True
+blind_challenge_148,22,Matched crystal template,7I9J,A1B89,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9392,-7.215,0.379,True
+blind_challenge_149,20,Matched crystal template,7I9J,A1B89,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9726,-6.671,0.246,True
+blind_challenge_150,30,Matched crystal template,7I9J,A1B89,27,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9415,-6.495,0.334,True
+blind_challenge_151,24,Matched crystal template,7I9J,A1B89,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9383,-6.665,0.331,True
+blind_challenge_152,21,Matched crystal template,7I9J,A1B89,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8936,-5.862,0.577,True
+blind_challenge_153,23,Matched crystal template,7I9J,A1B89,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9563,-6.798,0.462,True
+blind_challenge_154,25,Matched crystal template,7I9J,A1B89,23,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9191,-6.747,0.35,True
+blind_challenge_155,24,Matched crystal template,7IAM,A1B8Z,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9516,-6.867,0.289,True
+blind_challenge_156,33,Matched crystal template,7I9J,A1B89,27,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9138,-7.018,0.943,True
+blind_challenge_157,23,Matched crystal template,9RM4,A1JHM,16,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.5907,-5.978,1.08,True
+blind_challenge_158,28,Matched crystal template,7I1W,A1BXO,15,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.1534,-5.038,1.147,True
+blind_challenge_159,24,Matched crystal template,7I9J,A1B89,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8908,-6.789,0.331,True
+blind_challenge_160,29,Matched crystal template,7I9J,A1B89,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9445,-6.647,0.488,True
+blind_challenge_161,23,Matched crystal template,7I9O,A1B9O,12,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.7681,-5.147,0.629,True
+blind_challenge_162,29,Matched crystal template,7I9J,A1B89,17,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8698,-7.018,0.523,True
+blind_challenge_163,26,Matched crystal template,9RM7,A1JHL,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.7417,0.444,0.67,False
+blind_challenge_164,25,Matched crystal template,7I9N,A1B85,12,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.6236,-5.883,0.412,True
+blind_challenge_165,28,Matched crystal template,7IAP,A1B9A,16,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.7696,-5.386,0.439,True
+blind_challenge_166,26,Matched crystal template,7I9O,A1B9O,20,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.7129,-6.209,0.351,True
+blind_challenge_167,23,Matched crystal template,7I9J,A1B89,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9291,-6.354,0.448,True
+blind_challenge_168,30,Matched crystal template,7I9J,A1B89,29,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9289,-6.296,0.549,True
+blind_challenge_169,31,Matched crystal template,7I9J,A1B89,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.881,-5.347,0.3,True
+blind_challenge_170,32,Matched crystal template,7I9K,A1B88,29,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8557,-5.549,0.345,True
+blind_challenge_171,20,Matched crystal template,7I9J,A1B89,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9683,-6.87,0.264,True
+blind_challenge_172,24,Matched crystal template,7I9J,A1B89,23,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9523,-6.579,0.279,True
+blind_challenge_173,27,Matched crystal template,7I9J,A1B89,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8988,-6.562,0.451,True
+blind_challenge_174,32,Matched crystal template,7I9J,A1B89,27,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9426,-6.491,0.406,True
+blind_challenge_175,22,Matched crystal template,7I9J,A1B89,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9508,-6.492,0.416,True
+blind_challenge_176,30,Matched crystal template,7I9J,A1B89,29,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9056,-6.2,0.389,True
+blind_challenge_177,27,Matched crystal template,7I9J,A1B89,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.7864,-5.132,0.659,True
+blind_challenge_178,32,Matched crystal template,7I9J,A1B89,27,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9233,-6.409,0.806,True
+blind_challenge_179,24,Matched crystal template,7I9J,A1B89,18,AI-built docking pose with light local relaxation to clear tight contact,0.8815,-6.877,0.664,True
+blind_challenge_180,19,Matched crystal template,7I9J,A1B89,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9617,-6.562,0.378,True
+blind_challenge_181,31,Matched crystal template,7I9J,A1B89,27,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9124,-6.339,0.375,True
+blind_challenge_182,24,Matched crystal template,7I9P,A1B9N,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9486,-6.183,0.467,True
+blind_challenge_183,24,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9789,-8.473,0.414,True
+blind_challenge_184,22,Matched crystal template,7I9U,A1B9E,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9406,-6.749,0.559,True
+blind_challenge_185,21,Matched crystal template,9RM6,A1JHN,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9594,-7.852,0.345,True
+blind_challenge_186,24,Larger ligand (no close template),7I9K,A1B88,10,Top-scoring pose from AI-built docking (GNINA score),0.4767,-5.842,,True
+blind_challenge_187,21,Matched crystal template,7IA3,A1B8I,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8955,-6.787,0.409,True
+blind_challenge_188,21,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.988,-7.45,0.412,True
+blind_challenge_189,23,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9755,-8.171,0.332,True
+blind_challenge_190,28,Matched crystal template,9RM7,A1JHL,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.942,-6.609,0.214,True
+blind_challenge_191,22,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9735,-7.499,0.41,True
+blind_challenge_192,32,Matched crystal template,9RM7,A1JHL,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.7791,-6.567,0.377,True
+blind_challenge_193,23,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9681,-8.048,0.418,True
+blind_challenge_194,29,Matched crystal template,9RM7,A1JHL,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9133,-6.376,0.203,True
+blind_challenge_195,22,Matched crystal template,7IAN,A1B8Y,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9542,-8.379,0.31,True
+blind_challenge_196,21,Matched crystal template,7IA6,A1B8L,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9267,-6.514,1.175,True
+blind_challenge_197,22,Matched crystal template,7I9Q,A1B9L,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.859,-6.512,0.208,True
+blind_challenge_198,23,Matched crystal template,7IAJ,A1B82,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9805,-7.922,0.299,True
+blind_challenge_199,23,Larger ligand (no close template),7I9K,A1B88,11,Top-scoring pose from AI-built docking (GNINA score),0.9474,-5.932,,True
+blind_challenge_200,24,Matched crystal template,7I9V,A1B9G,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.932,-7.379,0.418,True
+blind_challenge_201,31,Matched crystal template,9RM7,A1JHL,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.7953,-7.04,0.277,True
+blind_challenge_202,30,Matched crystal template,9RM7,A1JHL,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8694,-7.033,0.205,True
+blind_challenge_203,23,Matched crystal template,7IAP,A1B9A,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9408,-7.763,0.334,True
+blind_challenge_204,22,Matched crystal template,9RM6,A1JHN,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9603,-8.015,0.338,True
+blind_challenge_205,23,Matched crystal template,9RM6,A1JHN,21,AI-built docking pose with light local relaxation to clear tight contact,0.9311,-8.771,2.368,True
+blind_challenge_206,22,Matched crystal template,9RM7,A1JHL,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8593,-6.76,0.248,True
+blind_challenge_207,22,Matched crystal template,9RM6,A1JHN,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9267,-7.532,0.419,True
+blind_challenge_208,21,Matched crystal template,7IA1,A1B8K,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9205,-5.77,1.931,True
+blind_challenge_209,22,Matched crystal template,7IAP,A1B9A,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9462,-7.919,0.242,True
+blind_challenge_210,27,Matched crystal template,7IA7,A1B8W,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.975,-8.335,0.453,True
+blind_challenge_211,26,Larger ligand (no close template),7I9K,A1B88,11,Top-scoring pose from AI-built docking (GNINA score),0.9392,-5.782,,True
+blind_challenge_212,27,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9767,-8.268,0.349,True
+blind_challenge_213,23,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9925,-8.558,0.262,True
+blind_challenge_214,25,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9836,-7.177,0.206,True
+blind_challenge_215,24,Matched crystal template,9RM6,A1JHN,17,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.937,-6.996,0.387,True
+blind_challenge_216,24,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9762,-7.234,0.375,True
+blind_challenge_217,23,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9806,-7.869,0.291,True
+blind_challenge_218,21,Matched crystal template,7IA3,A1B8I,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9691,-7.273,0.405,True
+blind_challenge_219,25,Larger ligand (no close template),7I9K,A1B88,25,Top-scoring pose from AI-built docking (GNINA score),0.5026,-3.956,,True
+blind_challenge_220,25,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9533,-7.186,0.277,True
+blind_challenge_221,24,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9593,-6.626,0.504,True
+blind_challenge_222,23,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9748,-8.142,0.443,True
+blind_challenge_223,31,Matched crystal template,7I9L,A1B87,27,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9463,-6.265,0.368,True
+blind_challenge_224,24,Matched crystal template,7I9J,A1B89,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9012,-6.69,0.437,True
+blind_challenge_225,25,Matched crystal template,7I9N,A1B85,12,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.4629,-4.418,0.312,True
+blind_challenge_226,31,Matched crystal template,7I9J,A1B89,27,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9496,-6.952,0.383,True
+blind_challenge_227,33,Matched crystal template,7I9J,A1B89,29,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9184,-6.218,0.508,True
+blind_challenge_228,23,Matched crystal template,7I9J,A1B89,17,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9412,-6.179,0.496,True
+blind_challenge_229,32,Matched crystal template,7I9L,A1B87,27,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9401,-6.778,0.346,True
+blind_challenge_230,31,Matched crystal template,7I9J,A1B89,27,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9406,-6.674,0.368,True
+blind_challenge_231,31,Matched crystal template,7I9J,A1B89,27,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9387,-6.362,0.38,True
+blind_challenge_232,22,Matched crystal template,7HOP,A1BGY,14,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.7856,-4.802,0.419,True
+blind_challenge_233,25,Matched crystal template,7I9J,A1B89,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9071,-6.789,0.428,True
+blind_challenge_234,27,Matched crystal template,7I9V,A1B9G,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9769,-7.609,0.397,True
+blind_challenge_235,27,Matched crystal template,7I9K,A1B88,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9214,-6.006,1.103,True
+blind_challenge_236,36,Matched crystal template,7I9J,A1B89,29,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.7898,-5.868,0.854,True
+blind_challenge_237,21,Matched crystal template,7I9L,A1B87,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9508,-5.884,0.308,True
+blind_challenge_238,25,Matched crystal template,7I9J,A1B89,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9339,-6.749,0.427,True
+blind_challenge_239,21,Matched crystal template,7HP2,A1BHC,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8006,-5.465,0.631,True
+blind_challenge_240,21,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9595,-6.808,0.368,True
+blind_challenge_241,21,Matched crystal template,7I9J,A1B89,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9253,-5.828,0.493,True
+blind_challenge_242,21,Matched crystal template,7I9J,A1B89,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9472,-6.367,0.504,True
+blind_challenge_243,20,Matched crystal template,7I9O,A1B9O,17,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.949,-7.661,0.29,True
+blind_challenge_244,32,Matched crystal template,7I9J,A1B89,27,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9249,-5.928,0.366,True
+blind_challenge_245,31,Matched crystal template,7I9J,A1B89,27,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9418,-6.264,0.36,True
+blind_challenge_246,29,Matched crystal template,7I9J,A1B89,28,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9152,-6.674,0.271,True
+blind_challenge_247,22,Matched crystal template,7HP2,A1BHC,20,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.3758,-3.446,1.179,True
+blind_challenge_248,19,Matched crystal template,7I9J,A1B89,17,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9236,-6.265,0.532,True
+blind_challenge_249,22,Matched crystal template,7IAP,A1B9A,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9452,-7.471,0.465,True
+blind_challenge_250,24,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9863,-8.017,0.276,True
+blind_challenge_251,25,Matched crystal template,9RM6,A1JHN,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9699,-7.263,0.372,True
+blind_challenge_252,21,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9894,-8.026,0.29,True
+blind_challenge_253,24,Matched crystal template,7IAB,A1B8S,20,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9522,-7.528,0.328,True
+blind_challenge_254,22,Matched crystal template,7IA5,A1B8M,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9511,-7.005,0.327,True
+blind_challenge_255,22,Matched crystal template,7I9W,A1B9F,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9417,-8.003,0.289,True
+blind_challenge_256,25,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9766,-8.097,0.457,True
+blind_challenge_257,21,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9894,-7.436,0.36,True
+blind_challenge_258,25,Matched crystal template,9RM6,A1JHN,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9551,-7.068,0.336,True
+blind_challenge_259,23,Matched crystal template,7IA8,A1B8V,17,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9672,-7.143,0.319,True
+blind_challenge_260,23,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9824,-8.186,0.415,True
+blind_challenge_261,22,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9834,-7.232,0.361,True
+blind_challenge_262,22,Matched crystal template,7IA4,A1B8H,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9771,-7.825,0.405,True
+blind_challenge_263,21,Matched crystal template,9RM6,A1JHN,14,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9535,-4.861,0.465,True
+blind_challenge_264,21,Matched crystal template,7IA1,A1B8K,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9731,-6.492,1.166,True
+blind_challenge_265,25,Matched crystal template,7I9S,A1B9C,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9396,-8.291,0.473,True
+blind_challenge_266,23,Matched crystal template,7I9T,A1B9D,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9839,-9.123,0.289,True
+blind_challenge_267,27,Matched crystal template,7IA7,A1B8W,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.984,-8.279,0.325,True
+blind_challenge_268,21,Matched crystal template,7IA3,A1B8I,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9242,-8.441,0.344,True
+blind_challenge_269,25,Matched crystal template,7I9W,A1B9F,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9686,-7.971,0.34,True
+blind_challenge_270,23,Matched crystal template,7I9W,A1B9F,22,AI-built docking pose with light local relaxation to clear tight contact,0.8908,-7.719,1.459,True
+blind_challenge_271,23,Matched crystal template,7IA8,A1B8V,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9878,-8.241,0.35,True
+blind_challenge_272,25,Matched crystal template,9RM6,A1JHN,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9289,-7.212,0.386,True
+blind_challenge_273,29,Matched crystal template,7IAD,A1B9I,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.961,-7.273,0.408,True
+blind_challenge_274,26,Matched crystal template,9RM7,A1JHL,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8328,-6.497,0.383,True
+blind_challenge_275,30,Matched crystal template,7IAD,A1B9I,23,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9703,-7.031,0.369,True
+blind_challenge_276,29,Matched crystal template,7IAD,A1B9I,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9523,-8.493,0.501,True
+blind_challenge_277,25,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.935,-7.644,0.352,True
+blind_challenge_278,22,Matched crystal template,7I9S,A1B9C,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9906,-8.645,0.191,True
+blind_challenge_279,23,Matched crystal template,9RM6,A1JHN,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9803,-8.103,0.306,True
+blind_challenge_280,23,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9568,-7.669,0.384,True
+blind_challenge_281,21,Matched crystal template,7I9W,A1B9F,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9766,-7.757,0.184,True
+blind_challenge_282,25,Matched crystal template,9RM7,A1JHL,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.959,-7.299,0.231,True
+blind_challenge_283,28,Matched crystal template,7I9U,A1B9E,24,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9395,-7.177,0.671,True
+blind_challenge_284,26,Matched crystal template,7IA7,A1B8W,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9917,-9.092,0.312,True
+blind_challenge_285,27,Matched crystal template,7I9R,A1B9M,23,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8613,-7.435,0.595,True
+blind_challenge_286,29,Matched crystal template,9RM6,A1JHN,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9714,-7.925,0.425,True
+blind_challenge_287,30,Larger ligand (no close template),7I9K,A1B88,27,Top-scoring pose from AI-built docking (GNINA score),0.8137,-5.063,,True
+blind_challenge_288,25,Matched crystal template,7IA2,A1B8J,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8546,-6.479,0.634,True
+blind_challenge_289,26,Matched crystal template,9RM7,A1JHL,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8388,-6.966,0.287,True
+blind_challenge_290,26,Matched crystal template,7IA4,A1B8H,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8978,-7.966,0.556,True
+blind_challenge_291,25,Matched crystal template,7I9W,A1B9F,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9785,-7.858,0.247,True
+blind_challenge_292,20,Matched crystal template,7IA1,A1B8K,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9748,-5.792,1.168,True
+blind_challenge_293,26,Matched crystal template,9RM6,A1JHN,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9134,-6.676,1.382,True
+blind_challenge_294,24,Matched crystal template,7IA1,A1B8K,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8851,-6.612,0.39,True
+blind_challenge_295,22,Matched crystal template,9RM6,A1JHN,13,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9035,-6.162,0.779,True
+blind_challenge_296,21,Matched crystal template,7I9S,A1B9C,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.989,-7.992,0.244,True
+blind_challenge_297,22,Matched crystal template,7I9M,A1B86,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9752,-7.098,0.391,True
+blind_challenge_298,23,Matched crystal template,7IAM,A1B8Z,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9406,-7.175,0.139,True
+blind_challenge_299,28,Matched crystal template,9RM6,A1JHN,22,AI-built docking pose with light local relaxation to clear tight contact,0.9192,-7.328,0.506,True
+blind_challenge_300,23,Matched crystal template,7I9S,A1B9C,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9745,-7.675,0.453,True
+blind_challenge_301,23,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9486,-7.787,0.31,True
+blind_challenge_302,27,Larger ligand (no close template),7I9K,A1B88,11,Top-scoring pose from AI-built docking (GNINA score),0.8699,-4.375,,True
+blind_challenge_303,24,Matched crystal template,7IAJ,A1B82,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8408,-8.163,0.556,True
+blind_challenge_304,23,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9879,-8.655,0.368,True
+blind_challenge_305,22,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9647,-7.276,0.364,True
+blind_challenge_306,24,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9416,-8.082,0.309,True
+blind_challenge_307,24,Matched crystal template,7IAF,A1B9K,24,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.5774,-5.731,0.534,True
+blind_challenge_308,27,Matched crystal template,9RM6,A1JHN,22,AI-built docking pose with light local relaxation to clear tight contact,0.6907,-7.3,1.177,True
+blind_challenge_309,22,Matched crystal template,9RM6,A1JHN,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9837,-7.857,0.326,True
+blind_challenge_310,25,Matched crystal template,7I9R,A1B9M,25,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9038,-6.829,1.38,True
+blind_challenge_311,25,Matched crystal template,7I9S,A1B9C,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9144,-8.315,1.419,True
+blind_challenge_312,22,Matched crystal template,9RM6,A1JHN,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9448,-7.954,0.496,True
+blind_challenge_313,22,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9714,-6.911,0.372,True
+blind_challenge_314,23,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9704,-6.977,0.417,True
+blind_challenge_315,23,Matched crystal template,9RM6,A1JHN,13,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9431,-6.932,0.683,True
+blind_challenge_316,22,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9491,-7.015,0.361,True
+blind_challenge_317,23,Matched crystal template,7I9S,A1B9C,13,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9709,-8.513,0.546,True
+blind_challenge_318,12,Small fragment (no close template),7H1S,A1AJQ,9,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.8947,-4.254,,True
+blind_challenge_319,10,Small fragment (no close template),7H1S,A1AJQ,6,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.945,-3.571,,True
+blind_challenge_320,16,Small fragment (no close template),7H1S,A1AJQ,6,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.7831,-3.875,,True
+blind_challenge_321,11,Small fragment (no close template),7H1S,A1AJQ,10,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.8927,-4.15,,True
+blind_challenge_322,14,Matched crystal template,7HPA,A1BGQ,12,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.6427,-5.353,0.186,True
+blind_challenge_323,18,Matched crystal template,7I1L,A1BXE,17,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.6507,-4.981,0.649,True
+blind_challenge_324,14,Matched crystal template,7HPA,A1BGQ,12,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9461,-6.021,0.627,True
+blind_challenge_325,12,Small fragment (no close template),7H1S,A1AJQ,11,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.9202,-5.29,,True
+blind_challenge_326,17,Matched crystal template,7I9L,A1B87,16,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8867,-5.695,0.334,True
+blind_challenge_327,12,Small fragment (no close template),7H1S,A1AJQ,7,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.7185,-3.946,,True
+blind_challenge_328,11,Small fragment (no close template),7H1S,A1AJQ,10,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.909,-4.478,,True
+blind_challenge_329,13,Small fragment (no close template),7H1S,A1AJQ,11,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.9167,-4.043,,True
+blind_challenge_330,16,Matched crystal template,7H1P,US7,15,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.6394,-4.152,0.428,True
+blind_challenge_331,15,Small fragment (no close template),7H1S,A1AJQ,11,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.8573,-4.992,,True
+blind_challenge_332,13,Small fragment (no close template),7H1S,A1AJQ,11,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.9396,-4.467,,True
+blind_challenge_333,15,Small fragment (no close template),7H1S,A1AJQ,10,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.8695,-4.717,,True
+blind_challenge_334,12,Small fragment (no close template),7H1S,A1AJQ,10,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.6517,-4.797,,True
+blind_challenge_335,13,Small fragment (no close template),7H1S,A1AJQ,11,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.9208,-4.045,,True
+blind_challenge_336,13,Small fragment (no close template),7H1S,A1AJQ,11,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.9311,-3.954,,True
+blind_challenge_337,14,Small fragment (no close template),7H1S,A1AJQ,8,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.8403,-3.855,,True
+blind_challenge_338,30,Matched crystal template,9RM6,A1JHN,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.5332,-7.188,1.572,True
+blind_challenge_339,29,Matched crystal template,7I9W,A1B9F,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9519,-8.125,0.3,True
+blind_challenge_340,24,Matched crystal template,7I9W,A1B9F,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9703,-8.143,0.317,True
+blind_challenge_341,31,Matched crystal template,9RM7,A1JHL,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.7836,-6.313,0.574,True
+blind_challenge_342,28,Matched crystal template,7IA2,A1B8J,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8556,-7.993,0.385,True
+blind_challenge_343,23,Matched crystal template,7IA4,A1B8H,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.7051,-2.237,0.875,True
+blind_challenge_344,10,Small fragment (no close template),7H1S,A1AJQ,0,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.8616,-3.071,,True
+blind_challenge_345,12,Matched crystal template,7H1X,T6R,11,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9367,-3.712,0.36,True
+blind_challenge_346,10,Small fragment (no close template),7H1S,A1AJQ,6,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.9238,-3.659,,True
+blind_challenge_347,11,Small fragment (no close template),7H1S,A1AJQ,10,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.9276,-4.295,,True
+blind_challenge_348,15,Small fragment (no close template),7H1S,A1AJQ,11,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.955,-4.741,,True
+blind_challenge_349,13,Small fragment (no close template),7H1S,A1AJQ,10,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.8591,-4.111,,True
+blind_challenge_350,15,Matched crystal template,7H1J,JOV,13,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8942,-6.024,0.246,True
+blind_challenge_351,13,Matched crystal template,7H1I,VWJ,12,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9634,-5.395,0.312,True
+blind_challenge_352,13,Small fragment (no close template),7H1S,A1AJQ,11,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.7713,-4.308,,True
+blind_challenge_353,11,Small fragment (no close template),7H1S,A1AJQ,10,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.8816,-4.731,,True
+blind_challenge_354,12,Matched crystal template,7H2O,UWD,10,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8495,-4.645,0.241,True
+blind_challenge_355,17,Small fragment (no close template),7H1S,A1AJQ,9,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.8646,-5.765,,True
+blind_challenge_356,17,Matched crystal template,7H1S,A1AJQ,16,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.4922,-3.891,0.263,True
+blind_challenge_357,11,Small fragment (no close template),7H1S,A1AJQ,8,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.9482,-3.526,,True
+blind_challenge_358,11,Small fragment (no close template),7H1S,A1AJQ,10,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.9192,-4.623,,True
+blind_challenge_359,13,Matched crystal template,7H1V,A1AJS,12,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.928,-5.508,0.443,True
+blind_challenge_360,13,Small fragment (no close template),7H1S,A1AJQ,11,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.6599,-3.859,,True
+blind_challenge_361,13,Small fragment (no close template),7H1S,A1AJQ,8,Top-scoring fragment pose from AI-built docking (GNINA score + pocket contact match),0.5465,-4.228,,True
+blind_challenge_362,11,Matched crystal template,7H23,WKY,10,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.7784,-3.435,0.729,True
+blind_challenge_363,22,Matched crystal template,7IAJ,A1B82,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9236,-7.588,0.332,True
+blind_challenge_364,29,Matched crystal template,9RM6,A1JHN,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.979,-7.97,0.353,True
+blind_challenge_365,28,Matched crystal template,7IAF,A1B9K,25,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.7664,-6.589,0.594,True
+blind_challenge_366,23,Matched crystal template,9RM6,A1JHN,22,AI-built docking pose with light local relaxation to clear tight contact,0.7878,-7.422,0.937,True
+blind_challenge_367,28,Matched crystal template,7IAC,A1B8R,24,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9673,-8.035,0.34,True
+blind_challenge_368,27,Matched crystal template,7I9W,A1B9F,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.932,-6.21,0.415,True
+blind_challenge_369,25,Matched crystal template,7IAF,A1B9K,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.1106,-4.549,0.899,True
+blind_challenge_370,27,Matched crystal template,7IA2,A1B8J,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9518,-7.795,0.46,True
+blind_challenge_371,28,Matched crystal template,9RM7,A1JHL,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9081,-6.261,0.584,True
+blind_challenge_372,28,Matched crystal template,9RM7,A1JHL,24,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9399,-6.823,0.227,True
+blind_challenge_373,29,Matched crystal template,9RM7,A1JHL,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9138,-6.345,0.212,True
+blind_challenge_374,22,Matched crystal template,7IAK,A1B81,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9216,-7.981,0.269,True
+blind_challenge_375,30,Matched crystal template,7I9R,A1B9M,27,AI-built docking pose with light local relaxation to clear tight contact,0.7578,-7.612,0.626,True
+blind_challenge_376,28,Matched crystal template,7IA2,A1B8J,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9366,-8.118,0.346,True
+blind_challenge_377,23,Matched crystal template,7IA8,A1B8V,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9716,-7.53,0.369,True
+blind_challenge_378,26,Matched crystal template,9RM6,A1JHN,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9863,-8.42,0.428,True
+blind_challenge_379,25,Matched crystal template,9RM6,A1JHN,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9887,-7.602,0.403,True
+blind_challenge_380,23,Matched crystal template,9RM6,A1JHN,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9926,-8.407,0.36,True
+blind_challenge_381,27,Matched crystal template,7IA2,A1B8J,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8867,-7.645,0.545,True
+blind_challenge_382,28,Matched crystal template,9RM6,A1JHN,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9681,-8.384,0.338,True
+blind_challenge_383,25,Matched crystal template,7I9W,A1B9F,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9719,-7.452,0.285,True
+blind_challenge_384,25,Matched crystal template,7IA2,A1B8J,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.947,-8.731,0.528,True
+blind_challenge_385,28,Matched crystal template,9RM6,A1JHN,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9664,-7.419,0.515,True
+blind_challenge_386,28,Matched crystal template,9RM7,A1JHL,24,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9569,-6.733,0.264,True
+blind_challenge_387,28,Matched crystal template,7I9W,A1B9F,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9508,-6.96,0.313,True
+blind_challenge_388,27,Matched crystal template,9RM6,A1JHN,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9836,-7.33,0.419,True
+blind_challenge_389,31,Matched crystal template,7IAF,A1B9K,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.7501,-6.191,0.564,True
+blind_challenge_390,29,Matched crystal template,9RM7,A1JHL,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8884,-6.236,0.597,True
+blind_challenge_391,25,Matched crystal template,7IA2,A1B8J,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8161,-5.563,0.683,True
+blind_challenge_392,27,Matched crystal template,9RM7,A1JHL,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.8344,-6.096,0.246,True
+blind_challenge_393,33,Matched crystal template,7I9J,A1B89,29,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9476,-6.334,0.388,True
+blind_challenge_394,25,Matched crystal template,7I9Q,A1B9L,22,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9624,-6.549,0.472,True
+blind_challenge_395,25,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9574,-9.083,0.408,True
+blind_challenge_396,22,Matched crystal template,9RM6,A1JHN,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9046,-6.813,1.544,True
+blind_challenge_397,22,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9743,-7.169,0.356,True
+blind_challenge_398,22,Matched crystal template,9RM6,A1JHN,19,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9806,-8.457,0.372,True
+blind_challenge_399,18,Matched crystal template,7IA1,A1B8K,18,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9699,-7.117,0.285,True
+blind_challenge_400,23,Matched crystal template,9RM6,A1JHN,21,Top-scoring core-aligned pose from AI-built docking (GNINA score + template core fit),0.9907,-8.047,0.346,True
